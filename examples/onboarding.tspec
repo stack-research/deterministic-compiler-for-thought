@@ -1,0 +1,17 @@
+VERSION: 0
+TITLE: Team Onboarding Sprint
+GOAL: Build a repeatable onboarding system
+CONSTRAINT: Keep total time under two weeks
+CONSTRAINT: Minimize cross-team dependencies
+STEP: Identify 5 friction points
+STEP: Design onboarding checklist
+STEP: Pilot with two new hires
+STEP: Collect pilot feedback
+STEP: Publish playbook
+DEPENDENCY: Identify 5 friction points -> Design onboarding checklist
+DEPENDENCY: Design onboarding checklist -> Pilot with two new hires
+DEPENDENCY: Pilot with two new hires -> Collect pilot feedback
+DEPENDENCY: Collect pilot feedback -> Publish playbook
+METRIC: Time to first merged pull request
+METRIC: New hire satisfaction score
+ALLOW_CYCLES: false

@@ -1,0 +1,60 @@
+version = 1
+revision = 1
+requires-python = ">=3.12"
+
+[[package]]
+name = "dct"
+version = "0.1.0"
+source = { editable = "." }
+dependencies = [
+  { name = "jsonschema" },
+]
+
+[package.metadata]
+requires-dist = [
+  { name = "jsonschema", specifier = ">=4.23.0,<5" },
+]
+
+[[package]]
+name = "jsonschema"
+version = "4.25.1"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+  { name = "attrs" },
+  { name = "jsonschema-specifications" },
+  { name = "referencing" },
+  { name = "rpds-py" },
+]
+
+[[package]]
+name = "attrs"
+version = "25.1.0"
+source = { registry = "https://pypi.org/simple" }
+
+[[package]]
+name = "jsonschema-specifications"
+version = "2025.4.1"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+  { name = "referencing" },
+]
+
+[[package]]
+name = "referencing"
+version = "0.36.2"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+  { name = "attrs" },
+  { name = "rpds-py" },
+  { name = "typing-extensions" },
+]
+
+[[package]]
+name = "rpds-py"
+version = "0.25.1"
+source = { registry = "https://pypi.org/simple" }
+
+[[package]]
+name = "typing-extensions"
+version = "4.15.0"
+source = { registry = "https://pypi.org/simple" }

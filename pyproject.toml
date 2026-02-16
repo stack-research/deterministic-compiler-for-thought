@@ -1,0 +1,40 @@
+[build-system]
+requires = ["hatchling>=1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "dct"
+version = "0.1.0"
+description = "Deterministic Compiler for Thought"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12"
+authors = [
+  { name = "DCT Contributors" }
+]
+dependencies = [
+  "jsonschema>=4.23.0,<5"
+]
+
+[project.scripts]
+dct = "dct.cli:main"
+
+[dependency-groups]
+dev = [
+  "pytest>=8.3.0,<9",
+  "ruff>=0.9.0,<1"
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/dct"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
